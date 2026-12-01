@@ -1,0 +1,9 @@
+{
+  "把听过的歌记到 ListenBrainz，也支持 Koito、Maloja 等自建服务": "Gehörte Titel bei ListenBrainz scrobbeln, auch auf selbst gehosteten Servern wie Koito oder Maloja",
+  "在 ListenBrainz 的设置页里复制；自建服务填它给的 token": "Kopiere ihn von deiner ListenBrainz-Einstellungsseite; bei selbst gehosteten Servern den Token, den dieser ausgibt",
+  "服务器地址（可选）": "Serveradresse (optional)",
+  "用自建服务时填写，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz": "Nur für selbst gehostete Server, z. B. http://127.0.0.1:4110/apis/listenbrainz; leer lassen für ListenBrainz",
+  "请先在插件设置里填写 User token": "Trage zuerst den User token in den Plugin-Einstellungen ein",
+  "连不上 {server}：{msg}": "{server} ist nicht erreichbar: {msg}",
+  "User token 无效，请检查插件设置": "Der User token ist ungültig. Prüfe die Plugin-Einstellungen"
+}

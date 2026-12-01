@@ -1,0 +1,28 @@
+{
+  "id": "yesplaymusic.listenbrainz",
+  "name": "ListenBrainz",
+  "version": "0.1.0",
+  "author": "YesPlayMusic",
+  "repository": "https://github.com/qier222/ypm-plugin-listenbrainz",
+  "description": "把听过的歌记到 ListenBrainz，也支持 Koito、Maloja 等自建服务",
+  "minAppVersion": "3.1.0",
+  "main": "index.js",
+  "icon": "icon.png",
+  "permissions": {
+    "network": ["api.listenbrainz.org", "{setting:server}"]
+  },
+  "settings": [
+    {
+      "key": "token",
+      "label": "User token",
+      "type": "password",
+      "help": "在 ListenBrainz 的设置页里复制；自建服务填它给的 token",
+      "link": "https://listenbrainz.org/settings/"
+    },
+    {
+      "key": "server",
+      "label": "服务器地址（可选）",
+      "help": "用自建服务时填写，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz"
+    }
+  ]
+}

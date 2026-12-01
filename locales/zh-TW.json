@@ -1,0 +1,9 @@
+{
+  "把听过的歌记到 ListenBrainz，也支持 Koito、Maloja 等自建服务": "把聽過的歌記到 ListenBrainz，也支援 Koito、Maloja 等自架服務",
+  "在 ListenBrainz 的设置页里复制；自建服务填它给的 token": "在 ListenBrainz 的設定頁裡複製；自架服務填它給的 token",
+  "服务器地址（可选）": "伺服器位址（選填）",
+  "用自建服务时填写，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz": "使用自架服務時填寫，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz",
+  "请先在插件设置里填写 User token": "請先在外掛設定裡填寫 User token",
+  "连不上 {server}：{msg}": "連不上 {server}：{msg}",
+  "User token 无效，请检查插件设置": "User token 無效，請檢查外掛設定"
+}

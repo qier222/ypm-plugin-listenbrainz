@@ -1,0 +1,9 @@
+{
+  "把听过的歌记到 ListenBrainz，也支持 Koito、Maloja 等自建服务": "들은 곡을 ListenBrainz에 기록합니다. Koito, Maloja 등 자체 호스팅 서비스도 지원",
+  "在 ListenBrainz 的设置页里复制；自建服务填它给的 token": "ListenBrainz 설정 페이지에서 복사하세요. 자체 호스팅 서비스는 해당 서비스의 토큰을 입력",
+  "服务器地址（可选）": "서버 주소(선택)",
+  "用自建服务时填写，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz": "자체 호스팅 서비스를 쓸 때 입력. 예: http://127.0.0.1:4110/apis/listenbrainz. 비워 두면 ListenBrainz 사용",
+  "请先在插件设置里填写 User token": "먼저 플러그인 설정에서 User token을 입력하세요",
+  "连不上 {server}：{msg}": "{server}에 연결할 수 없습니다: {msg}",
+  "User token 无效，请检查插件设置": "User token이 유효하지 않습니다. 플러그인 설정을 확인하세요"
+}

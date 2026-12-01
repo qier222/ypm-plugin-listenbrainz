@@ -1,0 +1,9 @@
+{
+  "把听过的歌记到 ListenBrainz，也支持 Koito、Maloja 等自建服务": "再生した曲を ListenBrainz に記録します。Koito や Maloja などのセルフホストにも対応",
+  "在 ListenBrainz 的设置页里复制；自建服务填它给的 token": "ListenBrainz の設定ページからコピーします。セルフホストの場合はそのサービスのトークンを入力",
+  "服务器地址（可选）": "サーバーアドレス（任意）",
+  "用自建服务时填写，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz": "セルフホストを使う場合に入力。例：http://127.0.0.1:4110/apis/listenbrainz。空欄なら ListenBrainz を使用",
+  "请先在插件设置里填写 User token": "先にプラグイン設定で User token を入力してください",
+  "连不上 {server}：{msg}": "{server} に接続できません：{msg}",
+  "User token 无效，请检查插件设置": "User token が無効です。プラグイン設定を確認してください"
+}

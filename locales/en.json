@@ -1,0 +1,9 @@
+{
+  "把听过的歌记到 ListenBrainz，也支持 Koito、Maloja 等自建服务": "Scrobble what you listen to to ListenBrainz, or to a self-hosted server such as Koito or Maloja",
+  "在 ListenBrainz 的设置页里复制；自建服务填它给的 token": "Copy it from your ListenBrainz settings page; for a self-hosted server, use the token it gives you",
+  "服务器地址（可选）": "Server address (optional)",
+  "用自建服务时填写，例如 http://127.0.0.1:4110/apis/listenbrainz；留空使用 ListenBrainz": "Fill in when using a self-hosted server, e.g. http://127.0.0.1:4110/apis/listenbrainz; leave blank to use ListenBrainz",
+  "请先在插件设置里填写 User token": "Fill in the user token in the plugin settings first",
+  "连不上 {server}：{msg}": "Can't reach {server}: {msg}",
+  "User token 无效，请检查插件设置": "The user token is invalid. Check the plugin settings"
+}
